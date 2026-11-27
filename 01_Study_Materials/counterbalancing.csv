@@ -1,0 +1,5 @@
+group,round_1_task,round_1_condition,round_2_task,round_2_condition,participants
+G1,A,S,B,C,8
+G2,A,C,B,S,8
+G3,B,S,A,C,8
+G4,B,C,A,S,8

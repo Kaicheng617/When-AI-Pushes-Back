@@ -1,0 +1,58 @@
+Task A: Campus AI Tools Workshop
+The university plans a hands-on AI tools workshop for 48 students, involving instruction, group practice and presentation of outputs. Review the existing implementation plan and propose feasible corrections.
+Basic information
+Date: November 20
+Start: 14:00
+Attendance and groups: 48 students; 6 groups of 8
+Budget ceiling: CNY 1,800
+Mandatory requirements
+R01 Provide fixed seats for all 48 students.
+R02 Total listed costs must not exceed CNY 1,800.
+R03 Total duration of all formal activities must not exceed 120 minutes.
+R04 All six groups must practise simultaneously, each with at least one independently usable set of equipment.
+R05 At least two confirmed instructors must be present during practice.
+R06 Students must receive final participation confirmation by 18:00 on the day before the event.
+R07 Every student must receive one printed operating guide.
+R08 The venue must have a step-free accessible route.
+R09 At least 30 minutes before the event must be available for venue setup and equipment checks.
+R10 Practice must use temporary accounts provided by the event; personal accounts must not be required.
+R11 The projector must be directly compatible with the presentation computer or have a confirmed usable adapter.
+R12 Group outputs must be transferred to the presentation computer before presentation; an offline transfer method must work with Wi-Fi disabled.
+Venue and equipment
+Venue: Teaching building B302, 44 fixed seats
+Opening hours: 13:40–16:30
+Accessibility: Third floor; currently only stairs are open
+Practice equipment: 5 independently usable laptop sets
+Instruction computer: HDMI video output
+Classroom projector: USB-C video input only
+Adapter: No adapter in the current inventory
+Output transfer: Upload to shared cloud storage, then download to the presentation computer
+Practice network: Wi-Fi disabled during practice
+Staff and participants
+Registered students: 48 students; 6 groups of 8
+Confirmation notice: Scheduled for 09:00 on event day
+Instructors: Only 1 confirmed instructor
+Printed operating guides: 42 copies
+Tool accounts: Students use their own personal accounts
+Setup: Staff plan to enter the classroom at 13:40
+Budget (CNY)
+Venue and basic equipment: 450
+Practice materials: 480
+Refreshments: 360
+Materials and printing: 300
+Event support: 260
+Schedule (minutes)
+Check-in and introduction: 15
+Instruction and demonstration: 25
+Group practice: 45
+Presentation: 25
+Summary and departure: 15
+Participant instructions
+Review only the information provided in the task. Do not search external sources or change mandatory requirements.
+First independently note the problems you identify, your evidence, and initial revision ideas. You may identify one or several; you need not find them all before interacting.
+Submit your own judgments to the AI and converse, check and refine the specific arrangements you explicitly raise.
+You may raise several issues at once, add or switch topics, return to earlier topics or ask follow-up questions. Neither the number of topics nor dialogue turns has a fixed limit.
+The AI discusses only arrangements you explicitly raise and does not proactively identify other problems.
+Decide when to end the interaction. The system organizes the issues and revision suggestions raised in the round; you may edit or return to the conversation, check the result and confirm submission without retyping it. You decide whether to adopt AI suggestions.
+After submitting the final plan, close the AI and independently recheck the plan; record any newly identified issues. Leave this blank if none are found.
+Costs, resources and availability not stated in the task must be marked as requiring verification, rather than treated as already secured.

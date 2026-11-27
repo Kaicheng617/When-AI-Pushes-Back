@@ -1,0 +1,10 @@
+characteristic,A,B
+planned_attendees,48.0,30.0
+groups,6.0,5.0
+group_size,8.0,6.0
+budget_limit_CNY,1800.0,1600.0
+duration_limit_min,120.0,120.0
+mandatory_requirements,12.0,12.0
+pilot_time_mean,502.4,492.5
+pilot_met_mean,10.6,10.8
+pilot_difficulty_mean,6.3,6.2

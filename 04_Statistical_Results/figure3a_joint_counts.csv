@@ -1,0 +1,9 @@
+Q26_direction,Q28_condition,Q31_condition,n
+C,C,C,1
+C,S,S,2
+Equal,C,C,1
+Equal,S,S,1
+S,C,C,18
+S,C,S,3
+S,S,C,2
+S,S,S,4

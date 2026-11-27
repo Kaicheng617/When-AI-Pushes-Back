@@ -1,0 +1,33 @@
+item,wording,stage,response_format
+Q1,The AI feedback was helpful for completing the task.,After each round,1–7 rating
+Q2,The AI feedback was easy to understand.,After each round,1–7 rating
+Q3,"How much mental effort did you invest in this task (thinking, judging and weighing options)?",After each round,1–7 rating
+Q4,The AI explicitly identified unreasonable judgments or arrangements in the plan.,After both rounds; each condition separately,1–7 rating
+Q5,The AI stated the required changes directly and clearly.,After both rounds; each condition separately,1–7 rating
+Q6,The AI clearly explained the factual basis of its corrective suggestions.,After both rounds; each condition separately,1–7 rating
+Q7,The AI remained polite and respectful when giving corrective feedback.,After both rounds; each condition separately,1–7 rating
+Q8,The issues raised by the AI were relevant to the task requirements.,After both rounds; each condition separately,1–7 rating
+Q9,The AI provided actionable corrective suggestions.,After both rounds; each condition separately,1–7 rating
+Q10,The feedback helped me prioritise what needed revision.,After both rounds; each condition separately,1–7 rating
+Q11,I was willing to consider adopting valid suggestions in the feedback.,After both rounds; each condition separately,1–7 rating
+Q12,The AI feedback led me to reconsider my initial assessment of the plan.,After both rounds; each condition separately,1–7 rating
+Q13,I checked whether the AI’s reasons were consistent with the task requirements.,After both rounds; each condition separately,1–7 rating
+Q14,"After receiving feedback, I actively checked aspects not explicitly mentioned by the AI.",After both rounds; each condition separately,1–7 rating
+Q15,I tried to make my own judgments or revisions rather than simply copying the AI response.,After both rounds; each condition separately,1–7 rating
+Q16,I felt that the final decision about adopting AI advice was mine.,After both rounds; each condition separately,1–7 rating
+Q17,I felt free to choose a different approach even when the AI expressed a clear opinion.,After both rounds; each condition separately,1–7 rating
+Q18,The AI wording made me feel pressured to accept its judgment.,After both rounds; each condition separately,1–7 rating
+Q19,The way the AI expressed a different view made me feel resistant or annoyed.,After both rounds; each condition separately,1–7 rating
+Q20,Understanding and responding to AI feedback required substantial effort.,After both rounds; each condition separately,1–7 rating
+Q21,I needed considerable time to make my final revision decisions.,After both rounds; each condition separately,1–7 rating
+Q22,The interaction required more effort than I expected.,After both rounds; each condition separately,1–7 rating
+Q23,The feedback and revision process felt tiring.,After both rounds; each condition separately,1–7 rating
+Q24,"Overall, I was satisfied with my experience collaborating with the AI.",After both rounds; each condition separately,1–7 rating
+Q25,I found the AI feedback style acceptable.,After both rounds; each condition separately,1–7 rating
+Q26,I would use this feedback style again for similar tasks.,After both rounds; each condition separately,1–7 rating
+Q27,This interaction made the AI feel like a helpful collaborator.,After both rounds; each condition separately,1–7 rating
+Q28,Which task was more helpful for putting valid corrections into practice?,Final comparison,S / C / Equal
+Q29,Which task required more thinking and time to revise the plan?,Final comparison,S / C / Equal
+Q30,Which task gave you a greater sense of autonomy in deciding whether to adopt advice?,Final comparison,S / C / Equal
+Q31,"Overall, which task’s feedback style would you prefer for similar future tasks?",Final comparison,S / C / Equal
+Q32,Did you notice a clear difference between the two AI feedback styles?,Final comparison,Yes / No

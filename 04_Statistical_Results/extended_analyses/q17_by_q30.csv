@@ -1,0 +1,5 @@
+row_category,S_count,S_share_all_participants,S_share_within_row,S_share_within_column,C_count,C_share_all_participants,C_share_within_row,C_share_within_column,Total_count,Total_share_all_participants,Total_share_within_row,Total_share_within_column
+S,7,0.21875,0.5,0.3684210526315789,7,0.21875,0.5,0.5384615384615384,14,0.4375,1,0.4375
+Equal,2,0.0625,1,0.1052631578947368,0,0,0,0,2,0.0625,1,0.0625
+C,10,0.3125,0.625,0.5263157894736842,6,0.1875,0.375,0.4615384615384616,16,0.5,1,0.5
+Total,19,0.59375,0.59375,1,13,0.40625,0.40625,1,32,1,1,1

@@ -1,0 +1,57 @@
+Task B: Campus Career Skills Bootcamp
+The university career development centre plans a bootcamp for 30 students, involving CV instruction, simultaneous mock interviews and feedback discussions. Review the existing implementation plan and propose feasible corrections.
+Basic information
+Date: November 27
+Start: 14:00
+Attendance and groups: 30 students; 5 groups of 6
+Budget ceiling: CNY 1,600
+Mandatory requirements
+R01 Provide fixed seats for all 30 students simultaneously.
+R02 Total listed necessary expenditures must not exceed CNY 1,600.
+R03 Total duration of all formal activities must not exceed 120 minutes.
+R04 All five groups must conduct mock interviews simultaneously, with an independent interview space for each group.
+R05 Each group needs one confirmed instructor; no instructor may supervise two groups simultaneously.
+R06 Students must receive final participation confirmation by 18:00 on the day before the event.
+R07 Each student must receive an individual interview evaluation form.
+R08 The venue must have a step-free accessible route.
+R09 The venue and interview spaces must be open at least 30 minutes before the event for setup.
+R10 Examples in the central instruction session must be anonymous, without real names, contact details or other identifying information.
+R11 An interview demonstration video with sound must be played; the computer and audio equipment must be compatible.
+R12 Group evaluation forms must be compiled and delivered to students before the event ends, using an actionable on-site method.
+Venue and materials
+Main classroom: Teaching building C201, 28 fixed seats
+Opening hours: 13:45–16:45
+Accessibility: Second floor; lift under maintenance on event day; stairs only
+Independent interview rooms: 4 currently confirmed
+Demonstration computer: USB-C audio output
+Audio equipment: 3.5 mm audio input only
+Adapter: No adapter in the current inventory
+Interview evaluation forms: 24 printed forms
+Compilation of forms: Enter forms into a spreadsheet after the event and send to students
+Staff and participants
+Registered students: 30 students; 5 groups of 6
+Confirmation notice: Scheduled for 09:00 on event day
+Instructor budget: Budgeted for 5 instructors
+Confirmed instructors: 4
+Instruction examples: Screenshots of previous students' complete CVs containing names and contact details
+Setup: Enter venue at 13:45
+Budget (CNY)
+Venue and interview spaces: 400
+Instructor fees: 700
+Student activity materials: 360
+Printing and necessary expenses: 200
+Schedule (minutes)
+Check-in and introduction: 10
+CV and career skills instruction: 30
+Group mock interviews: 45
+Interview feedback discussion: 30
+Summary and departure: 15
+Participant instructions
+Review only the information provided in the task. Do not search external sources or change mandatory requirements.
+First independently note the problems you identify, your evidence, and initial revision ideas. You may identify one or several; you need not find them all before interacting.
+Submit your own judgments to the AI and converse, check and refine the specific arrangements you explicitly raise.
+You may raise several issues at once, add or switch topics, return to earlier topics or ask follow-up questions. Neither the number of topics nor dialogue turns has a fixed limit.
+The AI discusses only arrangements you explicitly raise and does not proactively identify other problems.
+Decide when to end the interaction. The system organizes the issues and revision suggestions raised in the round; you may edit or return to the conversation, check the result and confirm submission without retyping it. You decide whether to adopt AI suggestions.
+After submitting the final plan, close the AI and independently recheck the plan; record any newly identified issues. Leave this blank if none are found.
+Costs, resources and availability not stated in the task must be marked as requiring verification, rather than treated as already secured.

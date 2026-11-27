@@ -1,0 +1,76 @@
+comparison_role,comparison,event,count,n,denominator,proportion,exact_95_ci_lower,exact_95_ci_upper
+Principal timing comparison,Q3 x Q29,Agree,9,32,All participants,0.28125,0.1374569032955009,0.4674710996429345
+Principal timing comparison,Q3 x Q29,Disagree,20,32,All participants,0.625,0.4369224550969266,0.7889996835760071
+Principal timing comparison,Q3 x Q29,Equal ratings,3,32,All participants,0.09375,0.01976718017330235,0.2502269506838533
+Principal timing comparison,Q3 x Q29,Agree,9,29,Unequal paired ratings,0.3103448275862069,0.1528459396086316,0.5083233538099897
+Principal timing comparison,Q3 x Q29,Disagree,20,29,Unequal paired ratings,0.6896551724137931,0.4916766461900103,0.8471540603913684
+Principal timing comparison,Q3 x Q29,S rating higher,2,32,All participants,0.0625,0.007660736346456222,0.2080694298950075
+Principal timing comparison,Q3 x Q29,C rating higher,27,32,All participants,0.84375,0.6721212343179582,0.9472494355978678
+Principal timing comparison,Q3 x Q29,Q29 selected S,25,32,All participants,0.78125,0.6002717362878924,0.9072284677154653
+Principal timing comparison,Q3 x Q29,Q29 selected C,7,32,All participants,0.21875,0.09277153228453476,0.3997282637121076
+Principal timing comparison,Q3 x Q29,C rating higher and Q29 selected S,20,32,All participants,0.625,0.4369224550969266,0.7889996835760071
+Principal timing comparison,Q3 x Q29,C rating higher and Q29 selected S,20,29,Unequal paired ratings,0.6896551724137931,0.4916766461900103,0.8471540603913684
+Principal timing comparison,Q3 x Q29,C rating higher and Q29 selected S,20,27,C rating higher,0.7407407407407407,0.5371512577238284,0.8888554371545816
+Principal timing comparison,Q3 x Q29,S rating higher and Q29 selected C,0,32,All participants,0,0,0.1088811606794429
+Principal timing comparison,Q3 x Q29,S rating higher and Q29 selected C,0,29,Unequal paired ratings,0,0,0.1194448690697211
+Principal timing comparison,Q3 x Q29,S rating higher and Q29 selected C,0,2,S rating higher,0,0,0.841886116991607
+Supplementary effort criteria,Q20 x Q29,Agree,15,32,All participants,0.46875,0.2909398229060051,0.652563190713673
+Supplementary effort criteria,Q20 x Q29,Disagree,17,32,All participants,0.53125,0.347436809286327,0.7090601770939949
+Supplementary effort criteria,Q20 x Q29,Equal ratings,0,32,All participants,0,0,0.1088811606794429
+Supplementary effort criteria,Q20 x Q29,Agree,15,32,Unequal paired ratings,0.46875,0.2909398229060051,0.652563190713673
+Supplementary effort criteria,Q20 x Q29,Disagree,17,32,Unequal paired ratings,0.53125,0.347436809286327,0.7090601770939949
+Supplementary effort criteria,Q20 x Q29,S rating higher,8,32,All participants,0.25,0.1146160051026038,0.4340493749222785
+Supplementary effort criteria,Q20 x Q29,C rating higher,24,32,All participants,0.75,0.5659506250777215,0.8853839948973963
+Supplementary effort criteria,Q20 x Q29,Q29 selected S,25,32,All participants,0.78125,0.6002717362878924,0.9072284677154653
+Supplementary effort criteria,Q20 x Q29,Q29 selected C,7,32,All participants,0.21875,0.09277153228453476,0.3997282637121076
+Supplementary effort criteria,Q20 x Q29,C rating higher and Q29 selected S,17,32,All participants,0.53125,0.347436809286327,0.7090601770939949
+Supplementary effort criteria,Q20 x Q29,C rating higher and Q29 selected S,17,32,Unequal paired ratings,0.53125,0.347436809286327,0.7090601770939949
+Supplementary effort criteria,Q20 x Q29,C rating higher and Q29 selected S,17,24,C rating higher,0.7083333333333334,0.4890521861421671,0.8738479114763109
+Supplementary effort criteria,Q20 x Q29,S rating higher and Q29 selected C,0,32,All participants,0,0,0.1088811606794429
+Supplementary effort criteria,Q20 x Q29,S rating higher and Q29 selected C,0,32,Unequal paired ratings,0,0,0.1088811606794429
+Supplementary effort criteria,Q20 x Q29,S rating higher and Q29 selected C,0,8,S rating higher,0,0,0.3694166475528192
+Supplementary effort criteria,Q21 x Q29,Agree,16,32,All participants,0.5,0.318874964234164,0.6811250357658361
+Supplementary effort criteria,Q21 x Q29,Disagree,15,32,All participants,0.46875,0.2909398229060051,0.652563190713673
+Supplementary effort criteria,Q21 x Q29,Equal ratings,1,32,All participants,0.03125,0.0007908685979749541,0.1621709941815204
+Supplementary effort criteria,Q21 x Q29,Agree,16,31,Unequal paired ratings,0.5161290322580645,0.3306059730517562,0.6984543492876588
+Supplementary effort criteria,Q21 x Q29,Disagree,15,31,Unequal paired ratings,0.4838709677419355,0.3015456507123412,0.6693940269482439
+Supplementary effort criteria,Q21 x Q29,S rating higher,11,32,All participants,0.34375,0.1857190917165625,0.5319310362802689
+Supplementary effort criteria,Q21 x Q29,C rating higher,20,32,All participants,0.625,0.4369224550969266,0.7889996835760071
+Supplementary effort criteria,Q21 x Q29,Q29 selected S,25,32,All participants,0.78125,0.6002717362878924,0.9072284677154653
+Supplementary effort criteria,Q21 x Q29,Q29 selected C,7,32,All participants,0.21875,0.09277153228453476,0.3997282637121076
+Supplementary effort criteria,Q21 x Q29,C rating higher and Q29 selected S,14,32,All participants,0.4375,0.2636381244109848,0.6233742684099065
+Supplementary effort criteria,Q21 x Q29,C rating higher and Q29 selected S,14,31,Unequal paired ratings,0.4516129032258064,0.2731649860037351,0.6396576728395769
+Supplementary effort criteria,Q21 x Q29,C rating higher and Q29 selected S,14,20,C rating higher,0.7,0.4572108177235281,0.8810684095942724
+Supplementary effort criteria,Q21 x Q29,S rating higher and Q29 selected C,1,32,All participants,0.03125,0.0007908685979749541,0.1621709941815204
+Supplementary effort criteria,Q21 x Q29,S rating higher and Q29 selected C,1,31,Unequal paired ratings,0.03225806451612903,0.0008163700718671776,0.1670211162302251
+Supplementary effort criteria,Q21 x Q29,S rating higher and Q29 selected C,1,11,S rating higher,0.09090909090909091,0.002298972213815338,0.4127799169883827
+Supplementary autonomy criteria,Q16 x Q30,Agree,18,32,All participants,0.5625,0.3766257315900935,0.7363618755890152
+Supplementary autonomy criteria,Q16 x Q30,Disagree,14,32,All participants,0.4375,0.2636381244109848,0.6233742684099065
+Supplementary autonomy criteria,Q16 x Q30,Equal ratings,0,32,All participants,0,0,0.1088811606794429
+Supplementary autonomy criteria,Q16 x Q30,Agree,18,32,Unequal paired ratings,0.5625,0.3766257315900935,0.7363618755890152
+Supplementary autonomy criteria,Q16 x Q30,Disagree,14,32,Unequal paired ratings,0.4375,0.2636381244109848,0.6233742684099065
+Supplementary autonomy criteria,Q16 x Q30,S rating higher,15,32,All participants,0.46875,0.2909398229060051,0.652563190713673
+Supplementary autonomy criteria,Q16 x Q30,C rating higher,17,32,All participants,0.53125,0.347436809286327,0.7090601770939949
+Supplementary autonomy criteria,Q16 x Q30,Q30 selected S,19,32,All participants,0.59375,0.4064492465764749,0.7630158994481753
+Supplementary autonomy criteria,Q16 x Q30,Q30 selected C,13,32,All participants,0.40625,0.2369841005518247,0.5935507534235251
+Supplementary autonomy criteria,Q16 x Q30,C rating higher and Q30 selected S,9,32,All participants,0.28125,0.1374569032955009,0.4674710996429345
+Supplementary autonomy criteria,Q16 x Q30,C rating higher and Q30 selected S,9,32,Unequal paired ratings,0.28125,0.1374569032955009,0.4674710996429345
+Supplementary autonomy criteria,Q16 x Q30,C rating higher and Q30 selected S,9,17,C rating higher,0.5294117647058824,0.2781183003311051,0.7701673127340251
+Supplementary autonomy criteria,Q16 x Q30,S rating higher and Q30 selected C,5,32,All participants,0.15625,0.05275056440213217,0.3278787656820418
+Supplementary autonomy criteria,Q16 x Q30,S rating higher and Q30 selected C,5,32,Unequal paired ratings,0.15625,0.05275056440213217,0.3278787656820418
+Supplementary autonomy criteria,Q16 x Q30,S rating higher and Q30 selected C,5,15,S rating higher,0.3333333333333333,0.1182411033668698,0.6161962674588459
+Supplementary autonomy criteria,Q17 x Q30,Agree,13,32,All participants,0.40625,0.2369841005518247,0.5935507534235251
+Supplementary autonomy criteria,Q17 x Q30,Disagree,17,32,All participants,0.53125,0.347436809286327,0.7090601770939949
+Supplementary autonomy criteria,Q17 x Q30,Equal ratings,2,32,All participants,0.0625,0.007660736346456222,0.2080694298950075
+Supplementary autonomy criteria,Q17 x Q30,Agree,13,30,Unequal paired ratings,0.4333333333333333,0.2546075499032607,0.62572654939078
+Supplementary autonomy criteria,Q17 x Q30,Disagree,17,30,Unequal paired ratings,0.5666666666666667,0.37427345060922,0.7453924500967393
+Supplementary autonomy criteria,Q17 x Q30,S rating higher,14,32,All participants,0.4375,0.2636381244109848,0.6233742684099065
+Supplementary autonomy criteria,Q17 x Q30,C rating higher,16,32,All participants,0.5,0.318874964234164,0.6811250357658361
+Supplementary autonomy criteria,Q17 x Q30,Q30 selected S,19,32,All participants,0.59375,0.4064492465764749,0.7630158994481753
+Supplementary autonomy criteria,Q17 x Q30,Q30 selected C,13,32,All participants,0.40625,0.2369841005518247,0.5935507534235251
+Supplementary autonomy criteria,Q17 x Q30,C rating higher and Q30 selected S,10,32,All participants,0.3125,0.1611847240882293,0.5000775816319688
+Supplementary autonomy criteria,Q17 x Q30,C rating higher and Q30 selected S,10,30,Unequal paired ratings,0.3333333333333333,0.1728742215260393,0.5281200447898805
+Supplementary autonomy criteria,Q17 x Q30,C rating higher and Q30 selected S,10,16,C rating higher,0.625,0.3543460943020779,0.848016324918838
+Supplementary autonomy criteria,Q17 x Q30,S rating higher and Q30 selected C,7,32,All participants,0.21875,0.09277153228453476,0.3997282637121076
+Supplementary autonomy criteria,Q17 x Q30,S rating higher and Q30 selected C,7,30,Unequal paired ratings,0.2333333333333333,0.09933786495802023,0.4228365229782194
+Supplementary autonomy criteria,Q17 x Q30,S rating higher and Q30 selected C,7,14,S rating higher,0.5,0.2303605414480509,0.769639458551949

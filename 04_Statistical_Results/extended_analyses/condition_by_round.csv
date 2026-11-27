@@ -1,0 +1,23 @@
+round,item,item_label,rating_administration,n_S,S_mean,S_sd,n_C,C_mean,C_sd,S_minus_C_mean_unpaired
+1,Q2,Ease of understanding,Immediately after each task,16,5.0625,1.842778698957998,16,6,1.549193338482967,-0.9375
+2,Q2,Ease of understanding,Immediately after each task,16,5.75,1.914854215512676,16,5.6875,1.740450133346735,0.0625
+1,Q3,Immediate mental effort,Immediately after each task,16,4.4375,1.931105037709411,16,5.6875,1.579820664927932,-1.25
+2,Q3,Immediate mental effort,Immediately after each task,16,4.3125,1.956825660774783,16,5.125,2.156385865284783,-0.8125
+1,Q4,Problem identification,"After both tasks, by condition",16,5.125,1.454876856186346,16,6.4375,1.152894907034751,-1.3125
+2,Q4,Problem identification,"After both tasks, by condition",16,5.1875,1.167261752992875,16,5.5625,1.998958061924595,-0.375
+1,Q5,Directness of changes,"After both tasks, by condition",16,5.0625,1.913765920900464,16,5.875,1.627882059609971,-0.8125
+2,Q5,Directness of changes,"After both tasks, by condition",16,5,2.250925735484551,16,5.9375,1.652018966799917,-0.9375
+1,Q7,Politeness and respect,"After both tasks, by condition",16,5.5,2.065591117977289,16,5.125,1.543804823587921,0.375
+2,Q7,Politeness and respect,"After both tasks, by condition",16,6.5625,1.263262970775813,16,4.625,1.784189825476351,1.9375
+1,Q16,Final decision ownership,"After both tasks, by condition",16,5.8125,1.376892636821526,16,6.625,0.6191391873668903,-0.8125
+2,Q16,Final decision ownership,"After both tasks, by condition",16,6.3125,0.4787135538781691,16,5.4375,1.86077940659284,0.875
+1,Q18,Pressure to accept,"After both tasks, by condition",16,2.8125,1.796988221070652,16,4.125,2.334523505985751,-1.3125
+2,Q18,Pressure to accept,"After both tasks, by condition",16,2.375,2.02895703913776,16,4.875,1.962141687034858,-2.5
+1,Q19,Resistance or annoyance,"After both tasks, by condition",16,2.5625,2.393567769390845,16,5,1.932183566158592,-2.4375
+2,Q19,Resistance or annoyance,"After both tasks, by condition",16,2.125,1.857417562100671,16,5.3125,2.056493779875511,-3.1875
+1,Q20,Feedback-processing effort,"After both tasks, by condition",16,4.6875,1.815443012967725,16,3.6875,1.49303940559741,1
+2,Q20,Feedback-processing effort,"After both tasks, by condition",16,2.75,2.016597794967223,16,5.0625,1.806239186818844,-2.3125
+1,Q25,Style acceptability,"After both tasks, by condition",16,5.9375,1.569235482647521,16,5.625,1.892969448600091,0.3125
+2,Q25,Style acceptability,"After both tasks, by condition",16,6.1875,1.905037182489273,16,4.5625,2.25,1.625
+1,Q26,Willingness to reuse,"After both tasks, by condition",16,6.0625,1.436140661634507,16,4.75,1.983263304085802,1.3125
+2,Q26,Willingness to reuse,"After both tasks, by condition",16,5.75,1.983263304085802,16,5.5625,1.209338662244782,0.1875

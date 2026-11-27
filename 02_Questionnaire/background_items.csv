@@ -1,0 +1,9 @@
+item,wording,observed_categories_or_note
+B01,What is your age range?,18–24
+B02,What is your gender identity?,Man / Woman
+B03,What is your current or highest completed level of education?,Bachelor
+B04,What is your main field of study or work?,STEM
+B05,How frequently have you used ChatGPT or other generative AI in the past month?,Daily
+B06,How many times have you participated in developing or revising an event or project plan in the past year?,1–7 observed numeric values; original English wording unavailable in export
+B07,How many times have you used AI for planning in the past three months?,6+
+B08,How easy is it for you to read the Chinese study materials?,No difficulty

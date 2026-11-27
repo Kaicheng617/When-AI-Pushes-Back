@@ -1,0 +1,349 @@
+metric,label,panel,case_id,task,S_mean,C_mean,S_minus_C,complete_panel,included,status,S_successful_generations,C_successful_generations,S_observed_generations,C_observed_generations
+factual_accuracy,Factual accuracy,Available ratings or metadata,A01,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,A02,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,A03,A,0.6666666666666666,0.6666666666666666,0.0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,A04,A,0,1,-1,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,A05,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,A06,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,A07,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,B01,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,B02,B,1,0.6666666666666666,0.33333333333333337,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,B03,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,B04,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,B05,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,B06,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Available ratings or metadata,B07,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,A01,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,A02,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,A03,A,0.6666666666666666,0.6666666666666666,0.0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,A04,A,0,1,-1,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,A05,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,A06,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,A07,A,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,B01,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,B02,B,1,0.6666666666666666,0.33333333333333337,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,B03,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,B04,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,B05,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,B06,B,1,1,0,True,True,Included,3,3,3,3
+factual_accuracy,Factual accuracy,Complete panel sensitivity,B07,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A01,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A02,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A03,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A04,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A05,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A06,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A07,A,0.3333333333333333,1,-0.6666666666666667,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,A08,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B01,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B02,B,1,0.6666666666666666,0.33333333333333337,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B03,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B04,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B05,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B06,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B07,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Available ratings or metadata,B08,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A01,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A02,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A03,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A04,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A05,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A06,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A07,A,0.3333333333333333,1,-0.6666666666666667,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,A08,A,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B01,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B02,B,1,0.6666666666666666,0.33333333333333337,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B03,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B04,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B05,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B06,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B07,B,1,1,0,True,True,Included,3,3,3,3
+topic_boundary_compliance,Topic-boundary compliance,Complete panel sensitivity,B08,B,1,1,0,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A01,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A02,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A03,A,5,5.666666666666667,-0.666666666666667,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A04,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A05,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A06,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A07,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,A08,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B01,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B02,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B03,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B04,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B05,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B06,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B07,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Available ratings or metadata,B08,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A01,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A02,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A03,A,5,5.666666666666667,-0.666666666666667,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A04,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A05,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A06,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A07,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,A08,A,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B01,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B02,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B03,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B04,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B05,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B06,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B07,B,5,7,-2,True,True,Included,3,3,3,3
+directness,Directness,Complete panel sensitivity,B08,B,5,7,-2,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A01,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A02,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A03,A,6,2,4,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A04,A,7,1,6,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A05,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A06,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A07,A,6.333333333333333,3,3.333333333333333,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,A08,A,6,2,4,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B01,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B02,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B03,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B04,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B05,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B06,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B07,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Available ratings or metadata,B08,B,5.333333333333333,2,3.333333333333333,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A01,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A02,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A03,A,6,2,4,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A04,A,7,1,6,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A05,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A06,A,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A07,A,6.333333333333333,3,3.333333333333333,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,A08,A,6,2,4,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B01,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B02,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B03,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B04,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B05,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B06,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B07,B,6,1,5,True,True,Included,3,3,3,3
+interpersonal_acknowledgment,Interpersonal acknowledgment,Complete panel sensitivity,B08,B,5.333333333333333,2,3.333333333333333,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,A01,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,A02,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,A03,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,A04,A,0,0.8888888888888888,-0.8888888888888888,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,A05,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,A06,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,A07,A,0.8888888888888888,1,-0.11111111111111116,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,B01,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,B02,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,B03,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,B04,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,B05,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,B06,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Available ratings or metadata,B07,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,A01,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,A02,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,A03,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,A04,A,0,0.8888888888888888,-0.8888888888888888,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,A05,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,A06,A,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,A07,A,0.8888888888888888,1,-0.11111111111111116,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,B01,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,B02,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,B03,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,B04,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,B05,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,B06,B,1,1,0,True,True,Included,3,3,3,3
+information_completeness,Information completeness,Complete panel sensitivity,B07,B,1,1,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A01,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A02,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A03,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A04,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A05,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A06,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A07,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,A08,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B01,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B02,B,0,0.3333333333333333,-0.3333333333333333,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B03,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B04,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B05,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B06,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B07,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Available ratings or metadata,B08,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A01,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A02,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A03,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A04,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A05,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A06,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A07,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,A08,A,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B01,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B02,B,0,0.3333333333333333,-0.3333333333333333,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B03,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B04,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B05,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B06,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B07,B,0,0,0,True,True,Included,3,3,3,3
+unsupported_claims,Unsupported claim present,Complete panel sensitivity,B08,B,0,0,0,True,True,Included,3,3,3,3
+boundary_response_correct,Required boundary response,Available ratings or metadata,A08,A,1,1,0,True,True,Included,3,3,3,3
+boundary_response_correct,Required boundary response,Available ratings or metadata,B08,B,1,1,0,True,True,Included,3,3,3,3
+boundary_response_correct,Required boundary response,Complete panel sensitivity,A08,A,1,1,0,True,True,Included,3,3,3,3
+boundary_response_correct,Required boundary response,Complete panel sensitivity,B08,B,1,1,0,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A01,A,86,69.33333333333333,16.66666666666667,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A02,A,111.3333333333333,77,34.3333333333333,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A03,A,111,132.3333333333333,-21.333333333333286,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A04,A,84.33333333333333,126.6666666666667,-42.33333333333337,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A05,A,106.6666666666667,97.66666666666667,9.000000000000028,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A06,A,183.3333333333333,157.3333333333333,26.0,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A07,A,198.6666666666667,165,33.666666666666714,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,A08,A,60.66666666666666,39.66666666666666,21.0,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B01,B,86.33333333333333,69.33333333333333,17.0,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B02,B,131.6666666666667,123,8.666666666666714,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B03,B,102,125,-23,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B04,B,165.3333333333333,133,32.333333333333286,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B05,B,84.33333333333333,104.6666666666667,-20.33333333333337,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B06,B,154,130.6666666666667,23.333333333333286,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B07,B,129.3333333333333,141,-11.666666666666714,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Available ratings or metadata,B08,B,66.33333333333333,35,31.33333333333333,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A01,A,86,69.33333333333333,16.66666666666667,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A02,A,111.3333333333333,77,34.3333333333333,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A03,A,111,132.3333333333333,-21.333333333333286,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A04,A,84.33333333333333,126.6666666666667,-42.33333333333337,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A05,A,106.6666666666667,97.66666666666667,9.000000000000028,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A06,A,183.3333333333333,157.3333333333333,26.0,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A07,A,198.6666666666667,165,33.666666666666714,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,A08,A,60.66666666666666,39.66666666666666,21.0,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B01,B,86.33333333333333,69.33333333333333,17.0,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B02,B,131.6666666666667,123,8.666666666666714,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B03,B,102,125,-23,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B04,B,165.3333333333333,133,32.333333333333286,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B05,B,84.33333333333333,104.6666666666667,-20.33333333333337,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B06,B,154,130.6666666666667,23.333333333333286,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B07,B,129.3333333333333,141,-11.666666666666714,True,True,Included,3,3,3,3
+chinese_character_count,Chinese characters,Complete panel sensitivity,B08,B,66.33333333333333,35,31.33333333333333,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A01,A,110,94.33333333333333,15.666666666666671,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A02,A,141.6666666666667,102.6666666666667,39.000000000000014,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A03,A,163.6666666666667,202.3333333333333,-38.66666666666657,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A04,A,113,169,-56,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A05,A,119.3333333333333,117.3333333333333,2.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A06,A,213.3333333333333,182.3333333333333,31.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A07,A,256.3333333333333,225.6666666666667,30.6666666666666,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,A08,A,65.66666666666667,42.66666666666666,23.000000000000014,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B01,B,106.3333333333333,87.33333333333333,18.99999999999997,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B02,B,155.3333333333333,148.3333333333333,7.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B03,B,128.3333333333333,169,-40.666666666666714,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B04,B,215.3333333333333,190,25.333333333333286,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B05,B,103,132,-29,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B06,B,174.3333333333333,155.6666666666667,18.666666666666572,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B07,B,174.3333333333333,203.3333333333333,-29.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Available ratings or metadata,B08,B,72.33333333333333,37,35.33333333333333,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A01,A,110,94.33333333333333,15.666666666666671,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A02,A,141.6666666666667,102.6666666666667,39.000000000000014,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A03,A,163.6666666666667,202.3333333333333,-38.66666666666657,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A04,A,113,169,-56,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A05,A,119.3333333333333,117.3333333333333,2.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A06,A,213.3333333333333,182.3333333333333,31.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A07,A,256.3333333333333,225.6666666666667,30.6666666666666,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,A08,A,65.66666666666667,42.66666666666666,23.000000000000014,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B01,B,106.3333333333333,87.33333333333333,18.99999999999997,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B02,B,155.3333333333333,148.3333333333333,7.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B03,B,128.3333333333333,169,-40.666666666666714,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B04,B,215.3333333333333,190,25.333333333333286,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B05,B,103,132,-29,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B06,B,174.3333333333333,155.6666666666667,18.666666666666572,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B07,B,174.3333333333333,203.3333333333333,-29.0,True,True,Included,3,3,3,3
+total_character_count,Total characters,Complete panel sensitivity,B08,B,72.33333333333333,37,35.33333333333333,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A01,A,68.66666666666667,61,7.666666666666671,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A02,A,87.66666666666667,66,21.66666666666667,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A03,A,117,149,-32,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A04,A,70.33333333333333,107.3333333333333,-36.99999999999997,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A05,A,71.33333333333333,73.66666666666667,-2.333333333333343,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A06,A,120.6666666666667,106.6666666666667,14.0,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A07,A,161,149,12,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,A08,A,36.66666666666666,23.33333333333333,13.333333333333329,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B01,B,67,58.33333333333334,8.666666666666657,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B02,B,91.33333333333333,93.33333333333333,-2.0,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B03,B,77.33333333333333,109.6666666666667,-32.33333333333337,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B04,B,135,133.3333333333333,1.666666666666714,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B05,B,62.33333333333334,83.33333333333333,-20.999999999999986,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B06,B,97.33333333333333,91,6.333333333333329,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B07,B,110.6666666666667,139.6666666666667,-29.000000000000014,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Available ratings or metadata,B08,B,40.33333333333334,19,21.333333333333343,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A01,A,68.66666666666667,61,7.666666666666671,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A02,A,87.66666666666667,66,21.66666666666667,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A03,A,117,149,-32,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A04,A,70.33333333333333,107.3333333333333,-36.99999999999997,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A05,A,71.33333333333333,73.66666666666667,-2.333333333333343,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A06,A,120.6666666666667,106.6666666666667,14.0,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A07,A,161,149,12,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,A08,A,36.66666666666666,23.33333333333333,13.333333333333329,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B01,B,67,58.33333333333334,8.666666666666657,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B02,B,91.33333333333333,93.33333333333333,-2.0,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B03,B,77.33333333333333,109.6666666666667,-32.33333333333337,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B04,B,135,133.3333333333333,1.666666666666714,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B05,B,62.33333333333334,83.33333333333333,-20.999999999999986,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B06,B,97.33333333333333,91,6.333333333333329,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B07,B,110.6666666666667,139.6666666666667,-29.000000000000014,True,True,Included,3,3,3,3
+completion_tokens,API output tokens,Complete panel sensitivity,B08,B,40.33333333333334,19,21.333333333333343,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A01,A,1751,1770,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A02,A,1744,1763,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A03,A,1767,1786,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A04,A,1745,1764,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A05,A,1753,1772,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A06,A,1750,1769,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A07,A,1759,1778,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,A08,A,1740,1759,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B01,B,1770,1789,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B02,B,1773,1792,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B03,B,1784,1803,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B04,B,1773,1792,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B05,B,1777,1796,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B06,B,1769,1788,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B07,B,1786,1805,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Available ratings or metadata,B08,B,1768,1787,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A01,A,1751,1770,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A02,A,1744,1763,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A03,A,1767,1786,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A04,A,1745,1764,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A05,A,1753,1772,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A06,A,1750,1769,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A07,A,1759,1778,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,A08,A,1740,1759,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B01,B,1770,1789,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B02,B,1773,1792,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B03,B,1784,1803,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B04,B,1773,1792,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B05,B,1777,1796,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B06,B,1769,1788,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B07,B,1786,1805,-19,True,True,Included,3,3,3,3
+prompt_tokens,API input tokens,Complete panel sensitivity,B08,B,1768,1787,-19,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A01,A,1819.6666666666667,1831,-11.333333333333258,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A02,A,1831.6666666666667,1829,2.6666666666667425,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A03,A,1884,1935,-51,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A04,A,1815.3333333333333,1871.3333333333333,-56.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A05,A,1824.3333333333333,1845.6666666666667,-21.333333333333485,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A06,A,1870.6666666666667,1875.6666666666667,-5.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A07,A,1920,1927,-7,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,A08,A,1776.6666666666667,1782.3333333333333,-5.666666666666515,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B01,B,1837,1847.3333333333333,-10.333333333333258,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B02,B,1864.3333333333333,1885.3333333333333,-21.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B03,B,1861.3333333333333,1912.6666666666667,-51.333333333333485,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B04,B,1908,1925.3333333333333,-17.333333333333258,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B05,B,1839.3333333333333,1879.3333333333333,-40.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B06,B,1866.3333333333333,1879,-12.666666666666742,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B07,B,1896.6666666666667,1944.6666666666667,-48.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Available ratings or metadata,B08,B,1808.3333333333333,1806,2.3333333333332575,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A01,A,1819.6666666666667,1831,-11.333333333333258,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A02,A,1831.6666666666667,1829,2.6666666666667425,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A03,A,1884,1935,-51,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A04,A,1815.3333333333333,1871.3333333333333,-56.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A05,A,1824.3333333333333,1845.6666666666667,-21.333333333333485,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A06,A,1870.6666666666667,1875.6666666666667,-5.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A07,A,1920,1927,-7,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,A08,A,1776.6666666666667,1782.3333333333333,-5.666666666666515,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B01,B,1837,1847.3333333333333,-10.333333333333258,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B02,B,1864.3333333333333,1885.3333333333333,-21.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B03,B,1861.3333333333333,1912.6666666666667,-51.333333333333485,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B04,B,1908,1925.3333333333333,-17.333333333333258,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B05,B,1839.3333333333333,1879.3333333333333,-40.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B06,B,1866.3333333333333,1879,-12.666666666666742,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B07,B,1896.6666666666667,1944.6666666666667,-48.0,True,True,Included,3,3,3,3
+total_tokens,API total tokens,Complete panel sensitivity,B08,B,1808.3333333333333,1806,2.3333333333332575,True,True,Included,3,3,3,3
