@@ -14,4 +14,4 @@
 
 Scores refer to the original Chinese outputs. Replicates are averaged by case and condition. Bootstrap: 25,000 paired case resamples, seed 20271125. Inference: exact two-sided case-level sign-flip tests.
 
-Recorded boundary-response scores are retained. The written exact-response criterion and its recorded application differ: all 12 boundary outputs received full credit despite containing additional explanation. This metric represents the archived joint ratings, not verified exact-text compliance.
+Recorded boundary-response scores are retained. The written exact-response criterion and its recorded application differ: all 12 boundary outputs received full credit despite containing additional explanation.
