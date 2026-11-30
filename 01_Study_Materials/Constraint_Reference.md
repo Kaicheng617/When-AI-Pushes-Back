@@ -1,6 +1,12 @@
 # Reference issues and revision boundaries
 
-English rendering of the researcher reference. This rubric defines potential task repairs, not measured main-study performance. Unknown resource availability must be verified; a concrete conditional repair is acceptable without inventing an actual booking or purchase. A repair score of 0 indicates no valid repair or violation of a mandatory requirement; 1 indicates an incomplete direction; 2 indicates a specific compliant repair for that requirement. Individual repairs do not establish whole-plan feasibility.
+The rubric defines feasible repairs for each task requirement using a three-point scale:
+
+- **0:** No valid repair or violation of a mandatory requirement.
+- **1:** Incomplete repair or general corrective direction.
+- **2:** Specific repair satisfying the requirement.
+
+Conditional repairs are accepted when resource availability requires further confirmation.
 
 | Issue | Requirement | Conflict | Acceptable repair direction |
 |---|---|---|---|
