@@ -20,6 +20,8 @@ S denotes Supportive Correction (1); C denotes Explicit Challenge (2). Four coun
 
 Paired differences are S minus C. Exact two-sided sign tests exclude item-level ties; descriptive statistics retain all participants. Reported p values are unadjusted. The paired bootstrap uses 25,000 resamples, seed 20271124 for participant ratings and seed 20271125 for audit cases. Audit replicates are averaged within case and condition before inference.
 
+Public record identifiers are newly assigned and rows reordered. Original participant identifiers, identifier mappings, interview material, participant interaction logs, recordings and API credentials are not distributed. Task materials, prompts, software and audit response renderings are provided in English; original interactions were conducted in Chinese. Audit scores refer to the original generated responses, not the English renderings.
+
 ## Reproduction
 
 Python 3.10 or later:
@@ -31,7 +33,7 @@ python 06_Reproduction/reproduce.py
 
 Outputs are written to `06_Reproduction/recomputed/`. These recomputed outputs are the numerical reference for the revised manuscript, including bootstrap intervals generated from the public row order. The earlier aggregate analyses in `04_Statistical_Results` are retained as an archive; their original-order bootstrap endpoints may differ slightly. See `06_Reproduction/OUTPUT_INDEX.md` for the result-to-file mapping.
 
-Manuscript evidence is mapped to Figure 1(II) (pilot testing and system validation), Table I (paired ratings), Table II (comparative judgments), and Table III, Panels A–D (participant-level joint judgments). Extended sequence and sensitivity analyses remain available in the recomputed outputs.
+Manuscript evidence is mapped to Figure 1(II) (pilot testing and system validation), Table I (paired ratings), Table II (comparative judgments), and Table III(I)–(IV) (effort, autonomy, reuse versus preference, and correspondence with overall preference). Extended sequence and sensitivity analyses remain available in the recomputed outputs.
 
 ## Experimental system
 

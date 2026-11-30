@@ -36,4 +36,6 @@ python -m unittest discover -s tests -v
 
 Printable cards: `printable_materials/task_cards.html`.
 
+The local test suite exercises the offline workflow with synthetic fixtures. Rapid sequential requests may intermittently encounter the session action lock (HTTP 400); the distributed experimental implementation is retained unchanged.
+
 New sessions and exports are stored locally under `study_data/` and `export_*/`. The source package contains no historical sessions, recordings, rating records or credentials.
