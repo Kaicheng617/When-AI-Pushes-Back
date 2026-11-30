@@ -1,7 +1,5 @@
 # Task B: Campus Career Skills Bootcamp
 
-English translation of the frozen Chinese task card (system v0.3.0).
-
 The university career development centre plans a bootcamp for 30 students, involving CV instruction, simultaneous mock interviews and feedback discussions. Review the existing implementation plan and propose feasible corrections.
 
 ## Basic information
