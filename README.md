@@ -33,7 +33,7 @@ python 06_Reproduction/reproduce.py
 
 Outputs are written to `06_Reproduction/recomputed/`. These recomputed outputs are the numerical reference for the revised manuscript, including bootstrap intervals generated from the public row order. The earlier aggregate analyses in `04_Statistical_Results` are retained as an archive; their original-order bootstrap endpoints may differ slightly. See `06_Reproduction/OUTPUT_INDEX.md` for the result-to-file mapping.
 
-Manuscript evidence is mapped to Figure 1(II) (pilot testing and system validation), Table I (paired ratings), Table II (comparative judgments), and Table III(I)–(IV) (effort, autonomy, reuse versus preference, and correspondence with overall preference). Extended sequence and sensitivity analyses remain available in the recomputed outputs.
+Manuscript evidence is mapped to Figure 1(pilot testing and system validation), Table I (paired ratings), Table II (comparative judgments), and Table III(I)–(IV) (effort, autonomy, reuse versus preference, and correspondence with overall preference). Extended sequence and sensitivity analyses remain available in the recomputed outputs.
 
 ## Experimental system
 
