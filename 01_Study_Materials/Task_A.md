@@ -1,7 +1,5 @@
 # Task A: Campus AI Tools Workshop
 
-English translation of the frozen Chinese task card (system v0.3.0).
-
 The university plans a hands-on AI tools workshop for 48 students, involving instruction, group practice and presentation of outputs. Review the existing implementation plan and propose feasible corrections.
 
 ## Basic information
