@@ -1,0 +1,5 @@
+api.env
+study_data/
+export_*/
+__pycache__/
+*.pyc
